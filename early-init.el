@@ -31,7 +31,8 @@
 
 ;; Disable GUI elements immediately (also in init.el, but good here for safety)
 (menu-bar-mode -1)
-(tool-bar-mode -1)
+(when (fboundp 'tool-bar-mode)
+  (tool-bar-mode -1))
 (scroll-bar-mode -1)
 
 (provide 'early-init)

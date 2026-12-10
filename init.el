@@ -355,21 +355,21 @@
 ;;; 7. Copilot
 ;; -----------------------------------------------------------------------------
 
-(use-package copilot
-  :vc (:url "https://github.com/copilot-emacs/copilot.el"
-            :rev :newest
-            :branch "main")
-  :bind (:map copilot-mode-map
-		 ("<tab>" . 'copilot-accept-completion)
-		 ("<backtab>" . 'indent-for-tab-command))
-  :hook
-  (prog-mode . copilot-mode)
-  :config
-  (add-to-list 'copilot-indentation-alist '(prog-mode 2))
-  (add-to-list 'copilot-indentation-alist '(org-mode 2))
-  (add-to-list 'copilot-indentation-alist '(text-mode 2))
-  (add-to-list 'copilot-indentation-alist '(clojure-mode 2))
-  (add-to-list 'copilot-indentation-alist '(emacs-lisp-mode 2)))
+;; (use-package copilot
+;;   :vc (:url "https://github.com/copilot-emacs/copilot.el"
+;;             :rev :newest
+;;             :branch "main")
+;;   :bind (:map copilot-mode-map
+;; 		 ("<tab>" . 'copilot-accept-completion)
+;; 		 ("<backtab>" . 'indent-for-tab-command))
+;;   :hook
+;;   (prog-mode . copilot-mode)
+;;   :config
+;;   (add-to-list 'copilot-indentation-alist '(prog-mode 2))
+;;   (add-to-list 'copilot-indentation-alist '(org-mode 2))
+;;   (add-to-list 'copilot-indentation-alist '(text-mode 2))
+;;   (add-to-list 'copilot-indentation-alist '(clojure-mode 2))
+;;   (add-to-list 'copilot-indentation-alist '(emacs-lisp-mode 2)))
 
 ;;; 8. Tools & Utils
 ;; -----------------------------------------------------------------------------
